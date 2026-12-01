@@ -54,6 +54,10 @@ claude mcp add threads "https://mcp.apify.com?tools=pomlabs/threads-scraper" -t 
 - [Export a Threads profile and its posts](https://apify.com/pomlabs/threads-scraper/examples/export-threads-profile-posts)
 - [Monitor a brand on Threads without an account](https://apify.com/pomlabs/threads-scraper/examples/threads-search-without-account)
 
+## Support, feedback and requests
+
+Questions, bug reports, complaints, feature requests, or an idea for a new tool? Email us at **pomexplica+support@gmail.com**, in any language. We read our inbox every day and answer every message. Suggestions and feedback of every kind are welcome: tell us what you need and we will look into it.
+
 ## More Actors by Pom Labs
 
 - [YouTube Transcript Scraper: Translate, No Login · $3/1K](https://apify.com/pomlabs/youtube-transcript-scraper?utm_source=github&utm_medium=readme&utm_campaign=threads-scraper)
