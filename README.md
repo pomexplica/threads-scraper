@@ -19,7 +19,7 @@ Get public data from Threads (Meta) as clean JSON: **keyword search results, pro
 
 ## Pricing
 
-**No login, no cookies, no account at risk. You pay only for what is delivered: $0.002 per post or profile.** Usernames that don't exist and invalid inputs are listed with the reason and never charged.
+**No login or cookies needed from you. You pay only for what is delivered: $0.002 per post or profile.** Usernames that don't exist and invalid inputs are listed with the reason and never charged.
 
 That is the free-plan price; Apify paid plans (Bronze, Silver, Gold) pay less per item.
 
